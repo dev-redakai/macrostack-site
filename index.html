@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MacroStack — Offline Pro Macro Camera &amp; Focus Stacking</title>
+  <style>
+    :root {
+      --bg-void: #05070D;
+      --bg-deep: #0B1020;
+      --surface: #101729;
+      --surface-soft: #0A0F1D;
+      --border: #22304D;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --cyan: #00F0FF;
+      --green: #00F5A0;
+      --amber: #FFB800;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Liberation Sans", sans-serif;
+      background: radial-gradient(circle at 82% 8%, rgba(0,240,255,0.16), transparent 44%),
+                  radial-gradient(circle at 14% 48%, rgba(168,85,247,0.12), transparent 42%),
+                  linear-gradient(180deg, var(--bg-void) 0%, var(--bg-deep) 55%, var(--bg-void) 100%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 48px 18px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(180deg, rgba(19,28,50,0.95), rgba(10,15,29,0.97));
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 32px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.48);
+      margin-bottom: 24px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, "Liberation Mono", monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green);
+      background: rgba(0,245,160,0.10);
+      border: 1px solid rgba(0,245,160,0.45);
+      border-radius: 999px;
+      padding: 5px 12px;
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 10px; font-size: 38px; letter-spacing: -0.025em; line-height: 1.1; }
+    h1 span { color: var(--cyan); }
+    .lead { color: #CBD5E1; font-size: 16px; margin: 0 0 24px; max-width: 620px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(90deg, var(--cyan), #38BDF8); color: var(--bg-void); }
+    .btn-secondary { background: rgba(0,245,160,0.12); color: var(--green); border: 1px solid rgba(0,245,160,0.55); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .card {
+      background: linear-gradient(180deg, var(--surface), var(--surface-soft));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 15px; color: var(--cyan); }
+    .card p { margin: 0; font-size: 13.5px; color: #CBD5E1; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .chip {
+      font-family: ui-monospace, SFMono-Regular, "Liberation Mono", monospace;
+      font-size: 11.5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(5,7,13,0.75);
+      border: 1px solid var(--border);
+      color: #E2E8F0;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding-top: 12px; border-top: 1px solid var(--border); }
+    footer a { color: var(--cyan); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="eyebrow">MacroStack Studio &middot; Android 10&ndash;16 (arm64-v8a)</div>
+      <h1>MacroStack <span>Pro Focus Stack</span></h1>
+      <p class="lead">
+        A 100% offline pro macro camera and automated focus-stacking studio powered by a native multi-threaded
+        C++20 optical engine. One-time purchase &mdash; zero ads, zero subscriptions, zero cloud uploads.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="MacroStack_v1_User_Manual.pdf">Read 16-Page User Manual (PDF)</a>
+        <a class="btn btn-secondary" href="privacy-policy.html">View Privacy Policy</a>
+      </div>
+      <div class="chip-row">
+        <span class="chip">CAMERA Permission Only</span>
+        <span class="chip">No INTERNET Permission</span>
+        <span class="chip">VCM-Synced Focus Stack</span>
+        <span class="chip">Focus Brush &amp; Ultra Bokeh</span>
+        <span class="chip">RAW DNG &amp; 16-Bit TIFF</span>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Automated Focus Stacking</h2>
+        <p>Tag- and timestamp-locked Auto-Range scan isolates your subject and stops before distracting backgrounds.</p>
+      </div>
+      <div class="card">
+        <h2>Live &amp; Gallery Focus Brush</h2>
+        <p>Paint exact HD focus areas with Draw/Erase, Ultra Bokeh outside, and damped Richardson-Lucy deconvolution inside.</p>
+      </div>
+      <div class="card">
+        <h2>Built-In Offline Manual</h2>
+        <p>The complete 16-page illustrated guide ships directly inside the app (tap <strong>?</strong> anytime) and as a web PDF above.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        <strong>MacroStack Studio</strong> &middot; Package <code>com.macrostack</code> &middot; v1.2.0<br />
+        Support: <a href="mailto:manikantgautam3@gmail.com">manikantgautam3@gmail.com</a> &middot;
+        <a href="privacy-policy.html">Privacy Policy</a> &middot;
+        <a href="MacroStack_v1_User_Manual.pdf">User Manual PDF</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

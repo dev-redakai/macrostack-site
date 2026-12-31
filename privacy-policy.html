@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MacroStack</title>
+  <style>
+    :root {
+      --bg-void: #05070D;
+      --bg-deep: #0B1020;
+      --surface: #101729;
+      --surface-soft: #0A0F1D;
+      --border: #22304D;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --cyan: #00F0FF;
+      --green: #00F5A0;
+      --amber: #FFB800;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Liberation Sans", "DejaVu Sans", sans-serif;
+      background: radial-gradient(circle at 85% 0%, rgba(0,240,255,0.12), transparent 45%),
+                  radial-gradient(circle at 12% 35%, rgba(168,85,247,0.10), transparent 40%),
+                  linear-gradient(180deg, var(--bg-void) 0%, var(--bg-deep) 50%, var(--bg-void) 100%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 18px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(180deg, rgba(19,28,50,0.94), rgba(10,15,29,0.96));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.45);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: ui-monospace, SFMono-Regular, "Liberation Mono", monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green);
+      background: rgba(0,245,160,0.10);
+      border: 1px solid rgba(0,245,160,0.40);
+      border-radius: 999px;
+      padding: 5px 12px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .pill {
+      font-family: ui-monospace, SFMono-Regular, "Liberation Mono", monospace;
+      font-size: 12px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(5,7,13,0.7);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .pill strong { color: var(--cyan); }
+    .card {
+      background: linear-gradient(180deg, var(--surface), var(--surface-soft));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: var(--cyan);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2 .num {
+      display: inline-flex;
+      width: 24px;
+      height: 24px;
+      align-items: center;
+      justify-content: center;
+      font-family: ui-monospace, SFMono-Regular, "Liberation Mono", monospace;
+      font-size: 12px;
+      font-weight: 700;
+      border-radius: 7px;
+      color: var(--bg-void);
+      background: var(--cyan);
+    }
+    p, li { color: #DCE5F2; font-size: 15px; }
+    ul { margin: 10px 0 0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, "Liberation Mono", monospace;
+      font-size: 13px;
+      color: var(--amber);
+      background: rgba(255,184,0,0.10);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .summary-box {
+      border-left: 3px solid var(--green);
+      background: rgba(0,245,160,0.06);
+      padding: 14px 18px;
+      border-radius: 0 12px 12px 0;
+      margin-top: 14px;
+    }
+    .summary-box p { margin: 0; color: var(--text); font-weight: 500; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    @media print {
+      body { background: #ffffff; color: #0f172a; padding: 0; }
+      .hero, .card { background: #ffffff; border: 1px solid #cbd5e1; box-shadow: none; }
+      p, li { color: #1e293b; }
+      h2 { color: #0e7490; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">100% Offline &middot; Zero Data Collection</div>
+      <h1>Privacy Policy &mdash; MacroStack</h1>
+      <p class="meta">
+        Effective Date: December 31, 2026 &nbsp;&bull;&nbsp;
+        Package: <code>com.macrostack</code> &nbsp;&bull;&nbsp;
+        Developer: <strong>MacroStack Studio</strong>
+      </p>
+      <div class="pill-row">
+        <span class="pill"><strong>CAMERA</strong> permission only</span>
+        <span class="pill">No <strong>INTERNET</strong> permission</span>
+        <span class="pill">No ads &middot; No analytics</span>
+        <span class="pill">No subscriptions</span>
+      </div>
+      <div class="summary-box">
+        <p>MacroStack is strictly offline. It does not collect, transmit, sell, rent, or share any personal data, images, telemetry, or device identifiers.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">1</span> Permissions Used</h2>
+      <p>MacroStack requests exactly <strong>one</strong> Android runtime permission:</p>
+      <ul>
+        <li><code>android.permission.CAMERA</code> &mdash; Used solely to access the device&rsquo;s physical camera lenses, display the live viewfinder preview, apply manual exposure and focus controls, capture still photos and RAW DNG frames, and run focus-bracketed sweeps.</li>
+      </ul>
+      <p>MacroStack intentionally does <strong>not</strong> request <code>INTERNET</code>, location, microphone, contacts, phone state, Bluetooth, or broad storage permissions.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">2</span> Data Processing &amp; Storage</h2>
+      <ul>
+        <li><strong>Zero Network Access:</strong> Without the <code>INTERNET</code> permission, the Android OS prevents MacroStack from transmitting any data off your device.</li>
+        <li><strong>Zero Third-Party SDKs:</strong> No advertising frameworks, analytics tools, crash-reporting SDKs, in-app purchases, or user-account systems are included.</li>
+        <li><strong>Strictly On-Device Engine:</strong> Focus-breathing alignment, Laplacian pyramid fusion, background bokeh isolation, focus-mask refinement, and damped Richardson-Lucy deconvolution run locally in an embedded C++20 native engine.</li>
+        <li><strong>Bundled Offline User Manual:</strong> The illustrated 16-page User Manual PDF ships inside the app and renders offline. If you tap <em>Save to Downloads</em>, it saves to <code>Downloads/MacroStack</code> via Android&rsquo;s scoped <code>MediaStore.Downloads</code> API.</li>
+        <li><strong>Saved Media:</strong> Photos, RAW DNG files, PNGs, 16-bit TIFFs, and completed focus-stacked images are saved to <code>DCIM/MacroStack</code> through Android&rsquo;s scoped <strong>MediaStore</strong> API.</li>
+        <li><strong>Local Session Data:</strong> Optional source frames, focus-depth maps, painted focus masks, and telemetry manifests remain inside app-private storage so you can compare slices and re-stack non-destructively.</li>
+        <li><strong>User-Initiated Sharing:</strong> If you tap Share, Android&rsquo;s system share sheet passes only the file you select to the app you choose.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">3</span> Data Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>Single Captures or Sessions:</strong> Open the item in <em>Studio Gallery</em>, tap the <em>Delete</em> icon, and confirm to permanently remove the image and its associated local session frames.</li>
+        <li><strong>All App Data:</strong> Uninstalling MacroStack (or clearing its app storage in Android Settings) permanently removes all app-private session data. Files exported to <code>DCIM/MacroStack</code> and <code>Downloads/MacroStack</code> can be removed anytime from your Photos or Files app.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">4</span> Children&rsquo;s Privacy</h2>
+      <p>MacroStack does not collect personal information from any user, including children under 13.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">5</span> Changes to This Policy</h2>
+      <p>If a future release introduces any new permission or data-handling feature, this Privacy Policy will be updated prior to release and the Effective Date above will be revised accordingly.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">6</span> Contact</h2>
+      <p>
+        For privacy questions or support inquiries, please contact:<br />
+        <strong>Developer:</strong> MacroStack Studio<br />
+        <strong>Email:</strong> <a href="mailto:manikantgautam3@gmail.com">manikantgautam3@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      MacroStack (<code>com.macrostack</code>) &copy; 2026 MacroStack Studio &mdash; Self-contained offline privacy notice (no external scripts, fonts, or trackers).
+    </footer>
+  </main>
+</body>
+</html>

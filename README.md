@@ -1,6 +1,6 @@
 # MacroStack — Official Public Docs Site
 
-Public documentation hosted on **GitHub Pages** for **MacroStack: Pro Focus Stack** (`com.macrostack`) by **MacroStack Studio**.
+Public documentation hosted on **GitHub Pages** for **MacroStack: Pro Focus Stack** (`com.macrostack`) by **Redakai Studio** (built by **Manikant Goutam**).
 
 - **Landing / Support:** https://dev-redakai.github.io/macrostack-site/
 - **Privacy Policy:** https://dev-redakai.github.io/macrostack-site/privacy-policy.html
